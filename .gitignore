@@ -1,0 +1,9 @@
+config.ps1
+repo_list.csv
+ado_repos_debug.txt
+workspace/
+logs/
+Scans/
+.mend/
+*.log
+

@@ -1,0 +1,5 @@
+@"
+repo_url,branch,project_name
+https://dev.azure.com/ORG/PROJECT/_git/repo1,,
+https://dev.azure.com/ORG/PROJECT/_git/repo2,,
+"@ | Out-File repo_list.example.csv -Encoding utf8
